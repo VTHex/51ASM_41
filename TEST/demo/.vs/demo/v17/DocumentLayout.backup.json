@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\VTHex\\51ASM_41\\demo\\",
+  "WorkspaceRootPath": "D:\\VTHex\\51ASM_41\\TEST\\demo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EAB52F36-2111-4B76-B5BA-4FF5DFECC748}|demo.vcxproj|D:\\VTHex\\51ASM_41\\demo\\demo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{EAB52F36-2111-4B76-B5BA-4FF5DFECC748}|demo.vcxproj|D:\\VTHex\\51ASM_41\\TEST\\demo\\demo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{EAB52F36-2111-4B76-B5BA-4FF5DFECC748}|demo.vcxproj|solutionrelative:demo.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -20,11 +20,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "demo.c",
-              "DocumentMoniker": "D:\\VTHex\\51ASM_41\\demo\\demo.c",
+              "DocumentMoniker": "D:\\VTHex\\51ASM_41\\TEST\\demo\\demo.c",
               "RelativeDocumentMoniker": "demo.c",
-              "ToolTip": "D:\\VTHex\\51ASM_41\\demo\\demo.c",
-              "RelativeToolTip": "demo.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\VTHex\\51ASM_41\\TEST\\demo\\demo.c*",
+              "RelativeToolTip": "demo.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-11-20T01:44:49.586Z",
               "EditorCaption": ""
